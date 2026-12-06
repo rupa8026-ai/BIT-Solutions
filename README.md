@@ -34,3 +34,6 @@ Q3. Create an array of Book objects (3 objects).
 Q4. Modify the Book class to include a private member function discountPrice that returns the price after applying a discount. 
     ● Add a public member function getDiscountedPrice that takes a discount percentage and uses the private discountPrice function. 
     ● Demonstrate the use of these functions in the main function. 
+
+Q5. Implement static member and static function in a class which calculate and display the total number of objects created. 
+    ● Write a well driven program.
