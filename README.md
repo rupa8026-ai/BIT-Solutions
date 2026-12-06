@@ -7,4 +7,13 @@
 
 # COMP 116 Introduction to  c++ Programming. 
 The software developed, such as assignments, tasks related to ths course comp-116 will be written on comp-116 branch. with subsequent breanches. 
- 
+## Assignment-1
+### 
+Lab Assignment 1 
+Q1. Define a class named Student with the following data members: 
+    ● rollno (int) 
+    ● name (string) 
+    ● year (int) 
+    ● program (string) 
+    ● email (string) 
+    Write a class in the program with appropriate member functions that asks a user to enter sample data, and then display it. 
