@@ -17,3 +17,13 @@ Q1. Define a class named Student with the following data members:
     ● program (string) 
     ● email (string) 
     Write a class in the program with appropriate member functions that asks a user to enter sample data, and then display it. 
+
+Q2. Define a class named Book with the following private data members: 
+    ● title (string) 
+    ● author (string) 
+    ● price (float) 
+    Add public member functions to set and get the values of these data members. Write a main function to: 
+    ● Create two Book objects. 
+    ● Set the values of their data members using the setter functions. 
+    ● Print the values using the getter functions. 
+ 
