@@ -26,4 +26,7 @@ Q2. Define a class named Book with the following private data members:
     ● Create two Book objects. 
     ● Set the values of their data members using the setter functions. 
     ● Print the values using the getter functions. 
- 
+    
+Q3. Create an array of Book objects (3 objects). 
+    Use a loop to set and get data for each Book object in the array. 
+    Write a main function to demonstrate this. 

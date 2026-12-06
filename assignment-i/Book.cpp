@@ -9,6 +9,10 @@
         ● Set the values of their data members using the setter functions.
         ● Print the values using the getter functions.
 
+    Q3. Create an array of Book objects (3 objects).
+        Use a loop to set and get data for each Book object in the array.
+        Write a main function to demonstrate this.
+
 */
 
 #include <iostream>
@@ -53,9 +57,8 @@ public: // public access modifier
     }
 };
 
-int main()
+void Question1_DisplayDetails()
 {
-
     // Create two Book objects.
     Book b1, b2;
 
@@ -69,22 +72,68 @@ int main()
     b2.setTitle("The Miracle of Self Discipline");
     b2.setAuthor("Brian Tracy");
     b2.setPrice(9.99);
-    
+
     // Set the values of their data members using the setter functions.
     // Print Book Details using getter functions
     cout << "Details for Book 1";
     cout << "\nTitle: " << b1.getTitle();
     cout << "\nAuthor: " << b1.getAuthor();
     cout << "\nPrice: " << b1.getPrice();
-    cout <<  "\n" << endl;
-    
-    
+    cout << "\n"
+         << endl;
+
     // Print Book Details using getter functions
     cout << "Details for Book 2";
     cout << "\nTitle: " << b2.getTitle();
     cout << "\nAuthor: " << b2.getAuthor();
     cout << "\nPrice: " << b2.getPrice();
-    cout <<endl;
+    cout << endl;
+}
+
+void Question2_DisplayListDetails()
+{
+    // An array of 3 Book objects
+    Book books[3];
+
+    // Using Loop to Set EACH Book Details
+    for (int i = 0; i < 3; i++)
+    {
+        cout << "\nEnter details for Book " << (i + 1) << ":" << endl;
+
+        string t, a;
+        float p;
+
+        cout << "Title: ";
+        getline(cin, t); // Reads full title with spaces
+
+        cout << "Author: ";
+        getline(cin, a); // Reads full author name
+
+        cout << "Price: ";
+        cin >> p;
+        cin.ignore(); // CRITICAL: Clears the leftover newline from 'cin >>'
+                      // so the next getline() doesn't skip!
+
+        // Use setters to set the book's property values
+        books[i].setTitle(t);
+        books[i].setAuthor(a);
+        books[i].setPrice(p);
+    }
+
+    // Using Loop to GET and DISPLAY EACH Book Details
+    cout << "\n\n--- Displaying Details for All Books ---" << endl;
+    for (int i = 0; i < 3; i++)
+    {
+        cout << "\nBook " << (i + 1) << " Details:" << endl;
+        cout << "Title:  " << books[i].getTitle() << endl;
+        cout << "Author: " << books[i].getAuthor() << endl;
+        cout << "Price:  $" << books[i].getPrice() << endl;
+    }
+}
+int main()
+{
+    // Question1_DisplayDetails();
+    Question2_DisplayListDetails();
 
     return 0;
 }
