@@ -59,13 +59,13 @@ int main()
 
     // display entered details
     cout << "\n\nEntered Student Details..."
-         << "\n Name: " << student.name             // accessing student object's name property to get saved student's name
-         << "\n Roll Number: " << student.rollno    // access object's property to retrieve saved values
-         << "\n Year: " << student.year             // access object's property to retrieve saved values
-         << "\n Program: " << student.program       // access object's property to retrieve saved values
-         << "\n Email Address: " << student.email   // access object's property to retrieve saved values
+         << "\n Name: " << student.name           // accessing student object's name property to get saved student's name
+         << "\n Roll Number: " << student.rollno  // access object's property to retrieve saved values
+         << "\n Year: " << student.year           // access object's property to retrieve saved values
+         << "\n Program: " << student.program     // access object's property to retrieve saved values
+         << "\n Email Address: " << student.email // access object's property to retrieve saved values
          << endl;
 
-    cout << "This ends Program of Assignment 1 - Question 1.";
+    cout << endl;
     return 0;
 }
