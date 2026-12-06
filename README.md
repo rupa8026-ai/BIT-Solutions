@@ -28,5 +28,9 @@ Q2. Define a class named Book with the following private data members:
     ● Print the values using the getter functions. 
     
 Q3. Create an array of Book objects (3 objects). 
-    Use a loop to set and get data for each Book object in the array. 
-    Write a main function to demonstrate this. 
+    ● Use a loop to set and get data for each Book object in the array. 
+    ● Write a main function to demonstrate this. 
+    
+Q4. Modify the Book class to include a private member function discountPrice that returns the price after applying a discount. 
+    ● Add a public member function getDiscountedPrice that takes a discount percentage and uses the private discountPrice function. 
+    ● Demonstrate the use of these functions in the main function. 

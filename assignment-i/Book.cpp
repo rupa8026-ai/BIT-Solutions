@@ -13,6 +13,9 @@
         Use a loop to set and get data for each Book object in the array.
         Write a main function to demonstrate this.
 
+    Q4. Modify the Book class to include a private member function discountPrice that returns the price after applying a discount.
+        Add a public member function getDiscountedPrice that takes a discount percentage and uses the private discountPrice function.
+        Demonstrate the use of these functions in the main function.
 */
 
 #include <iostream>
@@ -21,10 +24,16 @@ using namespace std;
 
 class Book // class
 {
-private: // private access modifier
-    string title;
-    string author;
-    float price;
+private:           // private access modifier
+    string title;  // title property
+    string author; // author property
+    float price;   // price property
+
+    float discountPrice(float discountPercentage) // private helper function to calculate discounted final price
+    {
+        // e.g., if price is 100 and discount is 20%: 100 - (100 * 0.20) = 80
+        return price - (price * (discountPercentage / 100.0f));
+    }
 
 public: // public access modifier
     // Individual Getter/ Accessor Methods/ Functions to get Values
@@ -36,7 +45,6 @@ public: // public access modifier
     {
         return author;
     }
-
     float getPrice() // returns price
     {
         return price;
@@ -54,6 +62,11 @@ public: // public access modifier
     void setPrice(float p)
     {
         price = p;
+    }
+
+    float getDiscountedPrice(float discountPercent) // public helper function to get the discounted final price
+    {
+        return discountPrice(discountPercent); // accessing private helper function
     }
 };
 
@@ -130,10 +143,58 @@ void Question2_DisplayListDetails()
         cout << "Price:  $" << books[i].getPrice() << endl;
     }
 }
+
+void Question3_DisplayDiscountedDetails()
+{
+    // An array of 3 Book objects
+    Book books[3];
+
+    // Using Loop to Set EACH Book Details
+    for (int i = 0; i < 3; i++)
+    {
+        cout << "\nEnter details for Book " << (i + 1) << ":" << endl;
+
+        string t, a;
+        float p;
+
+        cout << "Title: ";
+        getline(cin, t); // Reads full title with spaces
+
+        cout << "Author: ";
+        getline(cin, a); // Reads full author name
+
+        cout << "Price: ";
+        cin >> p;
+        cin.ignore(); // CRITICAL: Clears the leftover newline from 'cin >>'
+                      // so the next getline() doesn't skip!
+
+        // Use setters to set the book's property values
+        books[i].setTitle(t);
+        books[i].setAuthor(a);
+        books[i].setPrice(p);
+    }
+
+    // Using Loop to GET and DISPLAY EACH Book Details
+    cout << "\n\n--- Displaying Details for All Books ---" << endl;
+    for (int i = 0; i < 3; i++)
+    {
+        cout << "\nBook " << (i + 1) << " Details:" << endl;
+        cout << "Title:  " << books[i].getTitle() << endl;
+        cout << "Author: " << books[i].getAuthor() << endl;
+        cout << "Price:  $" << books[i].getPrice() << endl;
+
+        // Applying 15% discount and displaying discounted price
+        float discount = 15.0f;
+        cout << "The final Price after " << discount << "% discount: $"
+             << books[i].getDiscountedPrice(discount) << endl;
+    }
+}
+
 int main()
 {
     // Question1_DisplayDetails();
-    Question2_DisplayListDetails();
+    // Question2_DisplayListDetails();
+    Question3_DisplayDiscountedDetails();
 
     return 0;
 }
