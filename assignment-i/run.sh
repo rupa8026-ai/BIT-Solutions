@@ -12,6 +12,11 @@
 # chmod +x run.sh
 
 # Question-5
-g++ Click.cpp -o Click && ./Click
+# g++ Click.cpp -o Click && ./Click
+# Grant Execution Permission to the script file 
+# chmod +x run.sh
+
+
+g++ Civil.cpp -o Civil && ./Civil
 # Grant Execution Permission to the script file 
 # chmod +x run.sh

@@ -36,4 +36,15 @@ Q4. Modify the Book class to include a private member function discountPrice tha
     ● Demonstrate the use of these functions in the main function. 
 
 Q5. Implement static member and static function in a class which calculate and display the total number of objects created. 
-    ● Write a well driven program.
+    ● Write a well driven program. 
+
+Q6. Define a class named Civil with the following data members:
+    ● year (int) 
+    ● rollno (int) 
+    ● name (string) 
+    ● hod_name (string) - This should be a static data member. 
+    
+    ● Add public member functions to set and get the values of these data members. 
+    ● Add a static member function changeHOD to change the value of hod_name. 
+    ● Create an array of Civil objects and use a loop to set and get data for each Civil object. 
+    ● Demonstrate the use of the static member function to change the hod_name and display the updated value. 
